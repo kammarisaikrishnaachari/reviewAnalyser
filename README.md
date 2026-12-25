@@ -9,7 +9,7 @@ Install Ollama from https://ollama.com
 Then run:
 
 ```bash
-ollama pull qwen2.5:3b
+ollama pull qwen3.2:4b
 ```
 
 Create environment:
